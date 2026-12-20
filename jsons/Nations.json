@@ -1541,6 +1541,35 @@
 		"cities":["Antananarivo","Ambohimanga","Alasora","Ilafy","Ambohidratrimo","Ambohitantely","Ambohitrabiby","Ankazobe","Mantasoa",
 			"Antsirabe","Ambatondrazaka","Fianarantsoa","Toamasina","Mahajanga","Toliara","Antsiranana","Morondava","Mananjary","Ambositra",
 			"Vatomandry","Farafangana","Manakara","Sambava","Maroantsetra","Tôlanaro"]
+        },
+	{
+		"name": "Middag",
+		"leaderName": "Kamachat Aslamie",
+		"adjective": ["Middag"],
+		"startBias": ["Coast"],
+		"personality": "Kamachar Aslamie",
+		"preferredVictoryType": "Diplomatic",
+
+		"startIntroPart1": "Kamachat Aslamie. King of Middag. You were given a cane as a symbol of your local rule under Dutch overlordship. Between 1646 and 1650, the Dutch divided your lands into six parts and leased them to Chinese farmers. Oh, Kamachat Aslamie. Your people wish for your diplomatic pragmatism once more. Can you strike a deal that saves your people? Can you then break out of that deal and become the one to assign deals to others? Can you build a civilization that will stand the test of time?",
+
+		"declaringWar": "You've tested my patience enough!",
+		"attacked": "Idiot! You've signed your own death!",
+		"defeated": "We will never bow!",
+		"introduction": "Middag greets you with all its treasures!"
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?!",
+
+		"tradeRequest": "The unrelenting seas are sure to make your traders peckish.",
+
+		"outerColor": [38,50,66],
+		"innerColor": [214,170,80],
+		"favoredReligion": "Paganism",
+		"uniqueName": "Dadu Wangguo",
+		"uniques": ["Double movement in [Plains]", "[+1 Food] from [{unimproved} {Plains}] tiles [in all cities] <after discovering [Bronze Working]>"]
+		"cities":["Middag","Sada","Beodor","Deredonesel","Goema","Salagh","Dorida Amicien","Dorida Babat","Bodor",
+			"Babusaga","Tanatanaka","Waraoral","Varaval","Parrewan","Asock","Tavokol","Dobale","Babousack","Tarkais",
+			"Tarranongan","Aboan Auran","Aboan Balis","Tausa Talakey","Tausamato","Wandouliu","Varrut","Karahut","Tarawel"]
 	},
 	// City-States, continue from above if you want to add new civs, not below!
 	{
