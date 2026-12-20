@@ -768,7 +768,7 @@
 		"requiredTech": "Archery",
 		"obsoleteTech": "Construction",
 		"upgradesTo": "Composite Bowman",
-		"uniques": ["[+20]% Strength bonus for [Land] units within [2] tiles <when fighting in [Plains] tiles>"],
+		"uniques": ["[+20]% Strength <when fighting in [Plains] tiles>"],
 		"attackSound": "arrow"
 	}
   ]
