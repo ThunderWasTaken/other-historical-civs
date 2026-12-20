@@ -755,5 +755,20 @@
 		"promotions": ["Malagasy Spirit"],
 		"requiredResource": "Iron",
 		"attackSound": "metalhit"
+	},
+	{
+		"name": "Pingpu",
+		"unitType": "Archery",
+		"replaces": "Archer",
+		"uniqueTo": "Middag",
+		"movement": 2,
+		"strength": 5,
+		"rangedStrength": 7,
+		"cost": 40,
+		"requiredTech": "Archery",
+		"obsoleteTech": "Construction",
+		"upgradesTo": "Composite Bowman",
+		"uniques": ["[+20]% Strength bonus for [Land] units within [2] tiles <when fighting in [Plains] tiles>"],
+		"attackSound": "arrow"
 	}
   ]
